@@ -18,6 +18,7 @@
     "hexo-generator-tag": "latest",
     "hexo-renderer-inferno": "latest",
     "hexo-renderer-marked": "latest",
-    "hexo-theme-icarus": "latest"
+    "hexo-theme-icarus": "latest",
+    "semver": "^7.5.4"
   }
 }
