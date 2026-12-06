@@ -1,0 +1,8 @@
+baseURL: https://quietpillshere.github.io/
+languageCode: zh-cn
+title: 我的博客
+theme: PaperMod
+
+caches:
+  images:
+    dir: :cacheDir/images
