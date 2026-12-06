@@ -46,3 +46,13 @@ widgets:
       Email:
         icon: fas fa-envelope
         url: mailto:weisingxcw@outlook.com
+
+  - position: right
+    type: toc
+    index: true
+
+  - position: right
+    type: recent_posts
+
+plugins:
+  back_to_top: true
