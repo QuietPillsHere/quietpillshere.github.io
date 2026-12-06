@@ -1,11 +1,48 @@
 title: My Blog
-subtitle: ''
-description: ''
+subtitle: 'Stuff'
+description: 'Stuff i done'
 author: My Name
 language: zh-CN
 timezone: Asia/Shanghai
 
+source_dir: source
+public_dir: public
+
 url: https://quietpillshere.github.io
 permalink: :year/:month/:day/:title/
-
 theme: icarus
+
+variant: default
+appearance: auto
+
+navbar:
+  menu:
+    首页: /
+    归档: /archives
+    分类: /categories
+    标签: /tags
+    关于: /about
+  links:
+    GitHub:
+      icon: fab fa-github
+      url: https://github.com/quietpillshere
+
+search:
+  type: insight
+
+widgets:
+  - position: left
+    type: profile
+    author: My Name
+    author_title: Man / Fish
+    location: i here
+    avatar: https://avatars.githubusercontent.com/u/17921824?v=4
+    avatar_rounded: true
+    follow_link: https://github.com/quietpillshere
+    social_links:
+      GitHub:
+        icon: fab fa-github
+        url: https://github.com/quietpillshere
+      Email:
+        icon: fas fa-envelope
+        url: mailto:weisingxcw@outlook.com
