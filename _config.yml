@@ -1,0 +1,11 @@
+title: My Blog
+subtitle: ''
+description: ''
+author: My Name
+language: zh-CN
+timezone: Asia/Shanghai
+
+url: https://quietpillshere.github.io
+permalink: :year/:month/:day/:title/
+
+theme: icarus

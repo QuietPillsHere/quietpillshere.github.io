@@ -1,0 +1,20 @@
+{
+  "name": "hexo-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "hexo generate",
+    "clean": "hexo clean",
+    "server": "hexo server"
+  },
+  "dependencies": {
+    "hexo": "^7.1.1",
+    "hexo-generator-archive": "latest",
+    "hexo-generator-category": "latest",
+    "hexo-generator-index": "latest",
+    "hexo-generator-tag": "latest",
+    "hexo-renderer-inferno": "latest",
+    "hexo-renderer-marked": "latest",
+    "hexo-theme-icarus": "latest"
+  }
+}
