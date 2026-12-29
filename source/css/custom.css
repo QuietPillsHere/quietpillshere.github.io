@@ -1,0 +1,15 @@
+/* 命中 article 下正文容器及其段落/列表 */
+body section.section article .content,
+body section.section article .content p,
+body section.section article .content li {
+  font-size: 1.0rem !important;
+  line-height: 1.8 !important;
+  /*font-family: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif !important;*/
+}
+
+/* 保留代码块等宽字体 */
+body section.section article .content pre,
+body section.section article .content pre code {
+  /*font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;*/
+  font-size: 0.9em !important;
+}

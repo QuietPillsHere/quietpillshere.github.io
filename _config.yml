@@ -1,7 +1,7 @@
-title: My Blog
+title: 怪人甲博客
 subtitle: 'Stuff'
 description: 'Stuff i done'
-author: My Name
+author: 怪人甲
 language: zh-CN
 timezone: Asia/Shanghai
 
@@ -15,13 +15,19 @@ theme: icarus
 variant: default
 appearance: auto
 
+feed:
+  enable: true
+  type: atom       # 可选 atom 或 rss2，也可用数组同时输出
+  path: atom.xml   # 对应生成 public/atom.xml
+  limit: 20
+
 navbar:
   menu:
     首页: /
     归档: /archives
     分类: /categories
     标签: /tags
-    关于: /about
+    #关于: /about
   links:
     GitHub:
       icon: fab fa-github
@@ -33,7 +39,7 @@ search:
 widgets:
   - position: left
     type: profile
-    author: My Name
+    author: 怪人甲
     author_title: Man / Fish
     #location: i here
     avatar: https://avatars.githubusercontent.com/u/17921824?v=4

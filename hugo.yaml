@@ -1,8 +1,0 @@
-baseURL: https://quietpillshere.github.io/
-languageCode: zh-cn
-title: 我的博客
-theme: hexo
-
-caches:
-  images:
-    dir: :cacheDir/images

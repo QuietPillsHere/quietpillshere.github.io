@@ -167,6 +167,7 @@ module.exports = class extends Component {
             <link data-variant rel="stylesheet" href={fontCssUrl[variant]} />
             <link data-variant rel="stylesheet" href={url_for('/css/' + variant + '.css')} />
             <Plugins site={site} config={config} helper={helper} page={page} head={true} />
+            <link rel="stylesheet" href={url_for('/css/custom.css')} />
 
             {adsenseClientId ? <script data-ad-client={adsenseClientId}
                 src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" async></script> : null}
