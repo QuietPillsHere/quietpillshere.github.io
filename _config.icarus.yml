@@ -150,9 +150,9 @@ search:
 comment:
   type: giscus
   repo: QuietPillsHere/quietpillshere.github.io
-  repo_id: R_kgDOWIu8uQ
+  repoId: R_kgDOWIu8uQ
   category: Announcements
-  category_id: DIC_kwDOWIu8uc4DOppS
+  categoryId : DIC_kwDOWIu8uc4DOppS
   mapping: pathname
   strict: 0
   reactions_enabled: 1
