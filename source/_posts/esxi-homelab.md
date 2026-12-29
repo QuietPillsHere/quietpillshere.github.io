@@ -13,7 +13,6 @@ tag:
 ---
 
 ## 1 - 前言
-
 为了软路由专门搞工控机，难免会有“为一碟醋而包一桌饺子”的既视感。再加上家里的路由器，已刷了客制固件，满足了透明代理的需求。
 
 > ![老可靠的R7000](/images/router-firmware.png)
@@ -37,7 +36,7 @@ tag:
 ### 2.1 - 倍思J4125
 一个黑色，安静的小东西就此登场了。得益于J4125的低功耗，简单的鳍片式外壳，是完全的被动散热。
 
-我也选了乞丐配置，连WIFI芯片都没选，保留原来的路由负责WIFI网络。
+我也选了乞丐配置😎，连WIFI网卡都没选，保留旧R7000路由搞定WIFI信号。
 - 8G-DDR4内存
 - 250G内置SSD
 - 千兆网络lan接口x4
@@ -58,7 +57,6 @@ tag:
 > esxcli hardware pci pcipassthru set -d <网卡的PCIE地址> -e TRUE
 
 ## 3 - 网络架构
-
 以下是我预想的网络拓扑图
 > !["喜闻乐见"的旁路由](/images/network-topology.jpeg)
 
@@ -70,10 +68,14 @@ tag:
 > ![创建虚拟机时，把网卡直通设备都选上](/images/openwrt-vm-setting.png)
 
 ### 3.2 - 网络配置
-
 - 网络 --> DHCP/DNS --> 设置为网络内的唯一DHCP服务
-> ![重点：主路由的DHCP必须关闭，网络内出现多个DHCP服务竞争，会出现断网和抽风，不要问我怎么知道的](/images/openwrt-dhcp-setting.png)
+> ![重点：主路由的DHCP必须关闭，网络内出现多个DHCP服务竞争，会出现断网和抽风，不要问我怎么知道的🤡](/images/openwrt-dhcp-setting.png)
 - 网络 --> 接口 --> 设置上级路由为R7000
 > !["喜闻乐见"的旁路由](/images/openwrt-dhcp-gateway.png)
 
 ### 3.3 - 插件
+无脑上OpenClash👌
+> ![最新的Dashboard比以前更整洁、快速](/images/openwrt-openclash-running.png)
+
+## 4 - 收尾
+把多余的插件卸载、清理掉，有空再搞🤡。
