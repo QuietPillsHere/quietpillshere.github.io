@@ -29,15 +29,15 @@ jobs:
         with:
           repository: QuietPillsHere/darks-labs-clone
           path: lab-src
-          # 如果是私有仓库，取消下面注释并配置 PAT Secret：
-          # token: ${{ secrets.LAB_REPO_TOKEN }}
 
       - name: Use Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: package-lock.json
+          cache-dependency-path: |
+            blog/package-lock.json
+            blog/themes/icarus/package-lock.json
 
       - name: Install dependencies
         working-directory: blog
