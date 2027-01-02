@@ -8,7 +8,7 @@ timezone: Asia/Shanghai
 source_dir: source
 public_dir: public
 
-url: https://quietpillshere.github.io
+url: https://blog.bad-taste.app
 permalink: :year/:month/:day/:title/
 theme: icarus
 
