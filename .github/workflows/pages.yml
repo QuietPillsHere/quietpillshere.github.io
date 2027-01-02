@@ -19,20 +19,50 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout blog
         uses: actions/checkout@v4
+        with:
+          path: blog
+
+      - name: Checkout darks-labs-clone
+        uses: actions/checkout@v4
+        with:
+          repository: QuietPillsHere/darks-labs-clone
+          path: lab-src
+          # 如果是私有仓库，取消下面注释并配置 PAT Secret：
+          # token: ${{ secrets.LAB_REPO_TOKEN }}
+
       - name: Use Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: npm
+          cache-dependency-path: blog/package-lock.json
+
       - name: Install dependencies
-        run: npm install
-      - name: Build
+        working-directory: blog
+        run: npm ci
+
+      - name: Build Hexo
+        working-directory: blog
         run: npx hexo generate
+
+      - name: Copy /lab into public
+        run: |
+          mkdir -p blog/public/lab
+          rsync -a --delete \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='AGENTS.md' \
+            --exclude='CHANGELOG.md' \
+            --exclude='LICENSE.md' \
+            --exclude='README.md' \
+            lab-src/ blog/public/lab/
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ./blog/public
 
   deploy:
     needs: build
